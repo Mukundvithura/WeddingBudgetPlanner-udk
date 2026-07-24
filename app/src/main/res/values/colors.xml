@@ -1,0 +1,9 @@
+<resources>
+    <color name="maroon">#800020</color>
+    <color name="maroon_dark">#4D0013</color>
+    <color name="gold">#C9A227</color>
+    <color name="gold_light">#E8D48B</color>
+    <color name="cream">#FFF8E7</color>
+    <color name="text_dark">#3B2F2F</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Wedding Budget</string>
+    <string name="title">💒 Marriage Expense Calculator</string>
+    <string name="guests_label">Number of Guests: %d</string>
+    <string name="venue_label">Venue Type</string>
+    <string name="food_label">Food Type</string>
+    <string name="photo_label">Photography Package</string>
+    <string name="decor_label">Decorations</string>
+    <string name="bride_outfit">Bride Outfit Cost (₹)</string>
+    <string name="groom_outfit">Groom Outfit Cost (₹)</string>
+    <string name="jewelry">Jewelry Budget (₹)</string>
+    <string name="misc">Miscellaneous Expenses (₹)</string>
+    <string name="calculate">Calculate Wedding Budget 🎊</string>
+    <string name="veg">Vegetarian</string>
+    <string name="nonveg">Non-Vegetarian</string>
+    <string name="buffet">Premium Buffet</string>
+    <string name="total_label">Total Budget</string>
+
+    <string-array name="venue_types">
+        <item>🏛️ Marriage Hall</item>
+        <item>⭐ Luxury Hotel</item>
+        <item>🌴 Beach Resort</item>
+        <item>🛕 Temple</item>
+    </string-array>
+
+    <string-array name="photo_packages">
+        <item>Basic</item>
+        <item>Premium</item>
+        <item>Cinematic</item>
+    </string-array>
+
+    <string-array name="decor_types">
+        <item>Simple</item>
+        <item>Grand</item>
+        <item>Royal</item>
+    </string-array>
+</resources>
