@@ -27,7 +27,7 @@ public class MainActivity extends AppCompatActivity {
 
     // One slice color per expense category
     private final int[] sliceColors = {
-            0xFF800020, // maroon  - venue
+            0xFF26A69A, // teal    - venue (was maroon, blended into the card background)
             0xFFC9A227, // gold    - food
             0xFF42A5F5, // blue    - photography
             0xFFE8574F, // coral   - decoration
@@ -140,8 +140,12 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private String remarkFor(long total) {
+        // A decent professional certification costs about ₹15,000
+        long certs = total / 15_000;
         if (total < 500_000) return "😌 Simple and elegant.";
-        if (total < 1_500_000) return "🎉 Big fat wedding loading...";
+        if (total < 1_500_000)
+            return "🤦 Stupid idiot! Spend this much on certifications da — that's "
+                    + indianFormat.format(certs) + " certifications!";
         if (total < 3_000_000) return "💸 Your wallet needs emotional support.";
         return "🏦 Bank manager wants to know your location.";
     }
